@@ -35,6 +35,18 @@ To compile just the instructor helpers without a raylib installation, configure 
 
 [Official raylib releases](https://github.com/raysan5/raylib/releases) · [Raylib examples](https://www.raylib.com/examples.html)
 
+## Console checks (no raylib needed)
+
+Tasks 1 to 6 live in `src/core_logic.cpp` and `include/core_logic.hpp`, with no raylib code. Build and run the checks with:
+
+```sh
+cmake -S . -B build-core -DRELAY_BUILD_WINDOW=OFF
+cmake --build build-core --target core_tests
+build-core/core_tests
+```
+
+On Windows with Visual Studio, use `build-core\Debug\core_tests.exe` if the build uses the Debug configuration.
+
 ## Provided files
 
 | File | Purpose |
